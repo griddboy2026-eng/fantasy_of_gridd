@@ -1,0 +1,6 @@
+{
+  "name": "Fantasy Of Gridd: The Last Dream — Act I",
+  "description": "Playable PS1-era low-poly 3D dark-fantasy prototype and Act I design blueprint for The Sleeping Woods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

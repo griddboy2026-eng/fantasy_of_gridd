@@ -45,6 +45,8 @@ jobs:
             bun add @capacitor/android
             bun x --package @capacitor/cli cap add android
           fi
+          cp assets/icon-only.jpg assets/icon-only.png
+          bun x --package @capacitor/assets capacitor-assets generate --android
           bun x --package @capacitor/cli cap sync android
 
       - name: Build debug APK

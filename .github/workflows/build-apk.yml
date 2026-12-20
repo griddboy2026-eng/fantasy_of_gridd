@@ -33,6 +33,12 @@ jobs:
       - name: Set up Android SDK
         run: yes | /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=/usr/local/lib/android/sdk --licenses
 
+      - name: Setup Bun 
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install
+        
       - name: Sync Capacitor Android
         run: bun x cap sync android
 

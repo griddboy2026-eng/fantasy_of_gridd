@@ -40,7 +40,11 @@ jobs:
         run: bun install
         
       - name: Sync Capacitor Android
-        run: bun x --package @capacitor/cli cap sync android
+        run: |
+          if [ ! -d "android" ]; then
+            bun x --package @capacitor/cli cap add android
+          fi
+          bun x --package @capacitor/cli cap sync android
 
       - name: Build debug APK
         working-directory: android
